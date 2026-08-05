@@ -1,0 +1,12 @@
+section h2 {
+    display: inline-block;
+    padding-bottom: 0.25rem;
+}
+ 
+.card-title {
+    font-weight: 600;
+}
+ 
+footer {
+    background-color: #063922;
+}
